@@ -1,5 +1,6 @@
 # FieldsCapSet: Cap Set 问题与有限域定量 Roth 定理从零形式化证明（Lean 4）
 
+[![Lean 4 Formal Verification](https://github.com/Richord-Li/fields-capset-lean4/actions/workflows/formal-verify.yml/badge.svg)](https://github.com/Richord-Li/fields-capset-lean4/actions/workflows/formal-verify.yml)
 ![Lean Version](https://img.shields.io/badge/Lean-v4.36.0-blue)
 ![Dependencies](https://img.shields.io/badge/Mathlib-Zero_Dependencies-success)
 ![Sorry Count](https://img.shields.io/badge/sorry_%2F_axiom-0-brightgreen)
@@ -57,7 +58,7 @@ fields-capset-lean4/
 ├── scripts/
 │   ├── verify_capset_bounds.py           # 连分数最优鞍点有理参数与 F_{3^6} 分圆陪集搜索验算脚本
 │   └── extract_112cap.py                 # 14 阶伽罗瓦算子矩阵提取与低维极值预验算脚本
-├── ci/formal-verify.yml                  # CI 自动形式化验证工作流模板（可移入 .github/workflows/）
+├── .github/workflows/formal-verify.yml   # GitHub Actions 云端自动形式化验证流水线
 ├── lakefile.toml                         # Lake 工程配置（零外部依赖）
 ├── lean-toolchain                        # 锁定 Lean 4 版本 (leanprover/lean4:v4.36.0)
 └── LICENSE                               # MIT 开源许可证
