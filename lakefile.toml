@@ -1,0 +1,6 @@
+name = "FieldsCapSet"
+version = "0.1.0"
+defaultTargets = ["FieldsCapSet"]
+
+[[lean_lib]]
+name = "FieldsCapSet"
